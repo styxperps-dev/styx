@@ -839,7 +839,7 @@
   "The fill is the first valid signed price at least": "成交使用首个有效签名价格，至少等待",
   "The first draw is at the end of this hour.": "首次开奖在本小时结束时。",
   "The full margin": "全部保证金",
-  "The immutable cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "不可更改的现金上限将每个方向限制为 $2,000,000 加实际金库现金的 50 倍。用户入金、未平仓现金保证金和应计手续费不会提高该上限。",
+  "The built-in cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "不可更改的现金上限将每个方向限制为 $2,000,000 加实际金库现金的 50 倍。用户入金、未平仓现金保证金和应计手续费不会提高该上限。",
   "The jackpot is not active on this exchange yet.": "此交易所的奖池尚未启动。",
   "The latest 25 loss rewards, stakes, withdrawals and distributions.": "最近 25 笔亏损奖励、质押、提现和分配记录。",
   "The link on the card is your referral link: you earn a share of the fees of anyone who signs up through it.": "卡片上的链接是你的推荐链接，经此注册的人会为你带来手续费分成。",

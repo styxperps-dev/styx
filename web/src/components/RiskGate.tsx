@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { tx } from "../lib/i18n";
 import { PREVIEW } from "../lib/mode";
-import { useStore } from "../lib/store";
 
 // Shown once per browser before the first real trade: what can go wrong, in plain words.
 // Not shown in practice mode, where no money moves.
@@ -16,7 +15,8 @@ function acknowledged(): boolean {
 }
 
 export function RiskGate() {
-  const upgradeable = useStore((s) => Boolean(s.config?.recovery));
+  // The live exchange is upgradeable; this does not wait for the relayer to report it.
+  const upgradeable = true;
   // ?risk-check opens it in practice mode too, to look at it before the real launch.
   const [open, setOpen] = useState(() => (!PREVIEW && !acknowledged()) || (typeof location !== "undefined" && location.search.includes("risk-check")));
   const [agreed, setAgreed] = useState(false);

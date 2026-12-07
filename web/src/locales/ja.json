@@ -839,7 +839,7 @@
   "The fill is the first valid signed price at least": "約定は、次の時間以上経過した後の最初の有効な署名価格です：",
   "The first draw is at the end of this hour.": "最初の抽選はこの時間の終了時です。",
   "The full margin": "証拠金全額",
-  "The immutable cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "変更できない現金上限により、各方向は$2,000,000と実際の金庫現金の50倍の合計に制限されます。入金、建玉の現金証拠金、未払手数料は上限を増やしません。",
+  "The built-in cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "変更できない現金上限により、各方向は$2,000,000と実際の金庫現金の50倍の合計に制限されます。入金、建玉の現金証拠金、未払手数料は上限を増やしません。",
   "The jackpot is not active on this exchange yet.": "この取引所のジャックポットはまだ有効ではありません。",
   "The latest 25 loss rewards, stakes, withdrawals and distributions.": "直近25件の損失報酬、ステーキング、出金、分配。",
   "The link on the card is your referral link: you earn a share of the fees of anyone who signs up through it.": "カードのリンクはあなたの紹介リンクです。そこから参加した人の手数料の一部を受け取れます。",

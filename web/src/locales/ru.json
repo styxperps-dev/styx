@@ -839,7 +839,7 @@
   "The fill is the first valid signed price at least": "Исполнение по первой действующей подписанной цене не ранее чем через",
   "The first draw is at the end of this hour.": "Первый розыгрыш — в конце этого часа.",
   "The full margin": "Вся маржа",
-  "The immutable cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "Неизменяемый денежный потолок ограничивает каждую сторону суммой $2 000 000 плюс 50-кратные реальные средства хранилища. Депозиты, денежная маржа открытых позиций и начисленные комиссии потолок не увеличивают.",
+  "The built-in cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "Неизменяемый денежный потолок ограничивает каждую сторону суммой $2 000 000 плюс 50-кратные реальные средства хранилища. Депозиты, денежная маржа открытых позиций и начисленные комиссии потолок не увеличивают.",
   "The jackpot is not active on this exchange yet.": "Джекпот на этой бирже ещё не активен.",
   "The latest 25 loss rewards, stakes, withdrawals and distributions.": "Последние 25 наград за убытки, ставок, выводов и распределений.",
   "The link on the card is your referral link: you earn a share of the fees of anyone who signs up through it.": "На карточке ваша реферальная ссылка: вы получаете долю комиссий тех, кто зарегистрировался по ней.",

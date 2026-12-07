@@ -839,7 +839,7 @@
   "The fill is the first valid signed price at least": "The fill is the first valid signed price at least",
   "The first draw is at the end of this hour.": "The first draw is at the end of this hour.",
   "The full margin": "The full margin",
-  "The immutable cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "The immutable cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.",
+  "The built-in cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "The built-in cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.",
   "The jackpot is not active on this exchange yet.": "The jackpot is not active on this exchange yet.",
   "The latest 25 loss rewards, stakes, withdrawals and distributions.": "The latest 25 loss rewards, stakes, withdrawals and distributions.",
   "The link on the card is your referral link: you earn a share of the fees of anyone who signs up through it.": "The link on the card is your referral link: you earn a share of the fees of anyone who signs up through it.",

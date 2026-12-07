@@ -839,7 +839,7 @@
   "The fill is the first valid signed price at least": "체결은 최소 다음 시간이 지난 첫 유효 서명 가격을 사용합니다:",
   "The first draw is at the end of this hour.": "첫 추첨은 이번 시간 종료 시입니다.",
   "The full margin": "증거금 전액",
-  "The immutable cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "변경할 수 없는 현금 한도는 각 방향을 $2,000,000 + 실제 금고 현금의 50배로 제한합니다. 입금, 열린 현금 증거금, 발생 수수료는 이 한도를 높이지 않습니다.",
+  "The built-in cash ceiling limits each side to $2,000,000 plus 50 times actual vault cash. Deposits, open cash margin and accrued fees do not increase it.": "변경할 수 없는 현금 한도는 각 방향을 $2,000,000 + 실제 금고 현금의 50배로 제한합니다. 입금, 열린 현금 증거금, 발생 수수료는 이 한도를 높이지 않습니다.",
   "The jackpot is not active on this exchange yet.": "이 거래소의 잭팟은 아직 비활성 상태입니다.",
   "The latest 25 loss rewards, stakes, withdrawals and distributions.": "최근 25건의 손실 보상, 스테이킹, 출금, 분배 내역.",
   "The link on the card is your referral link: you earn a share of the fees of anyone who signs up through it.": "카드의 링크는 내 추천 링크입니다. 이 링크로 가입한 사용자의 수수료 일부를 받습니다.",
