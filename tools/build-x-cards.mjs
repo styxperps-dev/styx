@@ -40,6 +40,7 @@ const WATER = 372;
 
 const page = (body, { foot = "", mark = false } = {}) => `<!doctype html><html><head><style>
 @font-face { font-family: Castoro; src: url(data:font/woff2;base64,${font("castoro-titling-latin-400-normal.woff2")}) format("woff2"); }
+@font-face { font-family: "Geist Mono"; src: url(data:font/woff2;base64,${font("geist-mono-latin-wght-normal.woff2")}) format("woff2"); font-weight: 100 900; }
 @font-face { font-family: Archivo; src: url(data:font/woff2;base64,${font("archivo-latin-wdth-wght-normal.woff2")}) format("woff2"); font-weight: 100 900; }
 * { margin: 0; box-sizing: border-box; }
 body { width: 1280px; height: 853px; position: relative; overflow: hidden; font-family: Archivo, sans-serif; color: #ece7da; -webkit-font-smoothing: antialiased;
@@ -69,6 +70,9 @@ h1 { position: absolute; left: 62px; top: 118px; width: 1100px; font: 400 66px/1
 .check svg { width: 26px; height: 26px; color: #4cd7b6; }
 .bar { display: flex; height: 74px; border: 1.5px solid #26403c; border-radius: 3px; overflow: hidden; font: 400 34px Castoro; }
 .bar div { display: grid; place-items: center; }
+.ghlink { display: flex; align-items: center; gap: 26px; padding: 30px 36px; border: 1.5px solid #e6cf8f; border-radius: 4px; background: rgba(230,207,143,.07); color: #ece7da; font: 400 46px "Geist Mono", monospace; letter-spacing: -.01em; }
+.ghlink svg { width: 64px; height: 64px; color: #e6cf8f; flex: none; }
+.ghlink b { color: #e6cf8f; font-weight: 500; }
 </style></head><body>
 <div class="sky"></div><div class="waterline"></div><div class="ripple"></div>
 <div class="word">${refracted(WORD, WW, WH, WC0, WC1, WS, "#0a1514", "#0a1514", "w")}</div>
@@ -126,6 +130,10 @@ const cards = [
   ["10-know", page(`<h1>Know what<br>you're using.</h1><p class="sub">Read the docs before you trade.</p>
     <div class="area"><div class="row" style="align-items:flex-start"><div style="display:grid;gap:12px;width:560px">${["Custom referral links", "Emergency pause", "Recovery withdrawals", "Contract migration support"].map((t) => `<div class="chip" style="color:#ece7da">${t}</div>`).join("")}</div>
       <div style="display:grid;gap:14px;width:420px"><div class="box coin">Upgradeable exchange</div><div class="box">No outside audit</div></div></div></div>`, { mark: true })],
+  ["11-github", page(`<h1>Styx is<br>open source.</h1><p class="sub">Contracts, relayer and site. MIT license.</p>
+    <div class="area"><div class="ghlink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>github.com/<b>styxperps-dev/styx</b></span></div>
+      <div class="row" style="margin-top:22px">${["Exchange and vault", "Loss rewards and jackpot", "Relayer", "Every Elysium address"].map((t) => `<div class="chip">${t}</div>`).join("")}</div></div>`,
+    { foot: "No outside audit yet. Read the code, then decide." })],
 ];
 
 const browser = await chromium.launch();

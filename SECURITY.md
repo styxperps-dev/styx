@@ -1,8 +1,8 @@
 # Security
 
 Styx has not received an audit from an outside firm. The README describes the trusted price
-signer, operator roles, direct exits, settlement queue and immutable contracts. Review fixes in
-source may require a new deployment; source changes do not modify contracts already on Ethereum.
+signer, operator roles, the payout queue and the upgradeable exchange. A fix in the source reaches the
+live exchange only through an upgrade by its upgrade owner; the other contracts on Elysium are fixed.
 
 For a possible loss of funds, accounting error, authorization bypass, price manipulation or key
 exposure, use this repository's **Security → Advisories → Report a vulnerability** option if
