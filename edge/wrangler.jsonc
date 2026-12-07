@@ -1,0 +1,11 @@
+{
+  // api.styxperps.online: a Worker that passes requests on to the relayer's server (edge/worker.mjs).
+  // Published by tools/deploy-edge.sh, which also gives it the key it shares with the server.
+  "name": "styx-api",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "api.styxperps.online", "custom_domain": true }]
+  // Where the relayer's server is (UPSTREAM) is not written here: tools/deploy-edge.sh hands it over
+  // when it publishes, from a file outside the repository. Only this Worker uses it; no browser does.
+}
